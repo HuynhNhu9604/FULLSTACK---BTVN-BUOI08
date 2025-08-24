@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Section sản phẩm</title>
+    <style>
+      /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #fff;
+        color: #111;
+      }
+
+      /* Top Bar */
+      .top-bar {
+        background: #000;
+        color: #fff;
+        text-align: center;
+        padding: 8px;
+        font-size: 14px;
+      }
+
+      .top-bar a {
+        color: #fff;
+        text-decoration: underline;
+        margin-left: 5px;
+      }
+
+      /* Header */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      header .logo {
+        font-weight: bold;
+        font-size: 22px;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: #111;
+        font-size: 16px;
+      }
+
+      nav ul li a.active {
+        border-bottom: 2px solid #111;
+      }
+
+      .search-cart {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .search-box {
+        display: flex;
+        align-items: center;
+        border: 1px solid #ddd;
+        padding: 5px 10px;
+        border-radius: 5px;
+      }
+
+      .search-box input {
+        border: none;
+        outline: none;
+        padding: 5px;
+      }
+
+      .icon {
+        font-size: 20px;
+        cursor: pointer;
+      }
+
+      /* Layout */
+      .container {
+        display: flex;
+        padding: 20px 40px;
+        gap: 20px;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 220px;
+      }
+
+      .sidebar ul {
+        list-style: none;
+      }
+
+      .sidebar ul li {
+        padding: 10px 0;
+        font-size: 16px;
+        border-bottom: 1px solid #f2f2f2;
+        cursor: pointer;
+      }
+
+      .sidebar ul li:hover {
+        color: #007bff;
+      }
+
+      /* Main banner */
+      .main-banner {
+        flex: 1;
+        position: relative;
+      }
+
+      .main-banner img {
+        width: 100%;
+        border-radius: 8px;
+      }
+
+      .main-banner a {
+        position: absolute;
+        bottom: 20px;
+        left: 30px;
+        background: transparent;
+        color: #fff;
+        font-size: 18px;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Top bar -->
+    <div class="top-bar">
+      Summer Sale For All Swim Suits And Free Express Delivery – OFF 50%!
+      <a href="#">ShopNow</a>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="logo">Exclusive</div>
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Sign Up</a></li>
+        </ul>
+      </nav>
+      <div class="search-cart">
+        <div class="search-box">
+          <input type="text" placeholder="What are you looking for?" />
+          🔍
+        </div>
+        <span class="icon">♡</span>
+        <span class="icon">🛒</span>
+      </div>
+    </header>
+
+    <!-- Layout -->
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li>Woman’s Fashion</li>
+          <li>Men’s Fashion</li>
+          <li>Electronics</li>
+          <li>Home & Lifestyle</li>
+          <li>Medicine</li>
+          <li>Sports & Outdoor</li>
+          <li>Baby’s & Toys</li>
+          <li>Groceries & Pets</li>
+          <li>Health & Beauty</li>
+        </ul>
+      </aside>
+
+      <!-- Main banner -->
+      <section class="main-banner">
+        <img src="images/hero.jpg" alt="iPhone" class="banner-img" />
+        <a href="#">Shop Now →</a>
+      </section>
+    </div>
+  </body>
+</html>

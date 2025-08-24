@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Section tin tức</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #fff;
+        color: #111;
+        padding: 20px;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        gap: 20px;
+      }
+
+      /* Sidebar trái */
+      .sidebar-left .news-item {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 60px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+      }
+
+      .sidebar-left img {
+        width: 80px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 4px;
+      }
+
+      .sidebar-left h4 {
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      /* Tin chính ở giữa */
+      .main-news img {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+      }
+
+      .main-news h2 {
+        font-size: 24px;
+        font-weight: bold;
+        margin: 15px 0 10px;
+      }
+
+      .main-news p {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #444;
+      }
+
+      /* Sidebar phải */
+      .sidebar-right .news-item {
+        margin-bottom: 20px;
+      }
+
+      .sidebar-right img {
+        width: 100%;
+        border-radius: 6px;
+        margin-bottom: 8px;
+      }
+
+      .sidebar-right h4 {
+        font-size: 15px;
+        line-height: 1.4;
+      }
+
+      /* Responsive */
+      @media (max-width: 992px) {
+        .container {
+          grid-template-columns: 1fr;
+        }
+        .sidebar-left,
+        .sidebar-right {
+          order: 2;
+        }
+        .main-news {
+          order: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar trái -->
+      <aside class="sidebar-left">
+        <div class="news-item">
+          <img
+            src="https://photo.znews.vn/w660/Uploaded/jopluat/2025_08_21/thong_chot_22241626_1.jpg"
+            alt=""
+          />
+          <h4>
+            Danh tính 2 đối tượng lao xe vào CSCĐ bảo vệ buổi hợp luyện A80
+          </h4>
+        </div>
+        <div class="news-item">
+          <img
+            src="https://photo.znews.vn/w660/Uploaded/rfkbflu/2025_08_21/doan_nuoc_ngoai_znews_11_.jpg"
+            alt=""
+          />
+          <h4>
+            Cận cảnh quân đội Nga, Lào và Campuchia hợp luyện diễu binh 2/9
+          </h4>
+        </div>
+        <div class="news-item">
+          <img
+            src="https://i.vnbusiness.vn/2025/06/26/-1831-1750931125_860x0.jpg"
+            alt=""
+          />
+          <h4>Loạt thương vụ IPO 'bom tấn' ngành tài chính sắp được kích nổ</h4>
+        </div>
+        <div class="news-item">
+          <img
+            src="https://photo.znews.vn/w660/Uploaded/bpivpawv/2025_08_19/2025_08_16T192107Z_1349069385_UP1EL8G1HR5WI_RTRMADP_3_SOCCER_SPAIN_MLL_BAR_1_.JPG"
+            alt=""
+          />
+          <h4>Barca vỡ mộng</h4>
+        </div>
+        <div class="news-item">
+          <img
+            src="https://photo.znews.vn/w660/Uploaded/bpivpawv/2025_08_21/Baleba.JPG"
+            alt=""
+          />
+          <h4>Cái giá Baleba phơi bày sự điên rồ của thị trường cầu thủ</h4>
+        </div>
+      </aside>
+
+      <!-- Tin chính -->
+      <main class="main-news">
+        <img
+          src="https://media.vov.vn/sites/default/files/styles/large/public/2024-11/rs-mang_den_xanh_2_20241102123057.jpg"
+          alt=""
+        />
+        <h2>Cảnh trái ngược tại Đà Lạt, Măng Đen dịp 2/9</h2>
+        <p>
+          Kỳ nghỉ lễ 2/9, quỹ phòng tại Đà Lạt vẫn còn trống. Ở phía Măng Đen,
+          nhiều khách sạn và homestay đã kín khách. Khách nội địa vẫn là dòng
+          chủ lực của 2 điểm đến này. Tăng 370% lượt tìm kiếm khách sạn tại Hà
+          Nội
+        </p>
+      </main>
+
+      <!-- Sidebar phải -->
+      <aside class="sidebar-right">
+        <div class="news-item">
+          <img
+            src="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/8/23/a675bae6dde54a328f0068a4b7e7c2a9"
+            alt=""
+          />
+          <h4>Sài Gòn rực sắc cờ đỏ sao vàng trong ngày lễ độc lập đầu tiên</h4>
+        </div>
+        <div class="news-item">
+          <img
+            src="https://photo.znews.vn/w660/Uploaded/kbfoplb/2025_08_22/Hop_luyen_Ba_Dinh_lan1_znews_139_1.jpg"
+            alt=""
+          />
+          <h4>
+            Góc máy trên cao màn luyện diễu binh của 40.000 người cùng xe, pháo
+          </h4>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
